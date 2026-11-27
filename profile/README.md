@@ -1,42 +1,80 @@
 <div align="center">
+
 <img src="https://metraskeld.pages.dev/brand-icon.png" width="100" alt="Metraskeld logo" />
 
-# METRASKELD
+<h1>METRASKELD</h1>
 
-**Intelligent tools. Reliable decisions.**
+<strong>Intelligent tools. Reliable decisions.</strong>
 
 Intelligence infrastructure for AI agents, developers and automated workflows.
 
-[Website](https://metraskeld.pages.dev) · [Developer guide](https://metraskeld.pages.dev/developers) · [Apify Store](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence)
+<a href="https://metraskeld.pages.dev">Website</a> &nbsp;·&nbsp; <a href="https://metraskeld.pages.dev/developers">Developer quickstart</a> &nbsp;·&nbsp; <a href="https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence">Apify Store</a>
 
 </div>
 
-## Products
+---
 
-| Product | Status | Resources |
-| --- | --- | --- |
-| Quote Intelligence | Available | [Try on Apify](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence) · [Integration examples](https://github.com/Metraskeld/quote-intelligence) |
+## 01 / Product catalog
 
-Compare 2–5 structured supplier quotes, audit declared arithmetic, identify missing items and calculate potential savings. Machine-readable results for REST API and MCP workflows. USD 0.05 per eligible comparison; Apify pricing applies.
+### Quote Intelligence — available on Apify
 
-### Try a fictional scenario
+Compare 2–5 structured supplier quotes against a purchase request. Audit declared arithmetic, flag missing items and receive evidence-based decision guidance in machine-readable JSON.
 
-| Example | What it demonstrates |
+[**Explore Quote Intelligence →**](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence) &nbsp;·&nbsp; [Integration resources](https://github.com/Metraskeld/quote-intelligence)
+
+| REST API | MCP | Structured JSON |
+| :---: | :---: | :---: |
+| [API guide](https://github.com/Metraskeld/quote-intelligence/blob/main/docs/rest-api.md) | [Agent integration](https://github.com/Metraskeld/quote-intelligence/blob/main/docs/mcp-automation.md) | [Example input](https://github.com/Metraskeld/quote-intelligence/blob/main/examples/quotes.json) |
+
+## 02 / See the difference
+
+A fictional purchase request, two comparable offers, one documented result.
+
+| Supplier A | Supplier B | Potential savings |
+| ---: | ---: | ---: |
+| EUR 1,300 | EUR 1,170 | **EUR 130 (10%)** |
+
+Before VAT. Illustrative data, not a customer case or a guaranteed saving.
+
+| Try a scenario | Expected business status |
 | --- | --- |
-| [Find purchasing savings](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence/examples/compare-supplier-quotes) | Compare full offers |
-| [Detect missing items](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence/examples/detect-missing-quote-items) | Request clarification instead of guessing |
-| [Compare equal-price quotes](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence/examples/compare-equal-price-quotes) | Explicit price tie |
+| [Compare complete offers](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence/examples/compare-supplier-quotes) | `CONCLUANT` |
+| [Detect missing references](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence/examples/detect-missing-quote-items) | `PARTIEL` |
+| [Identify equal-price offers](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence/examples/compare-equal-price-quotes) | `EX_AEQUO_PRIX` |
 
-## Build with Metraskeld
+USD 0.05 per eligible completed comparison. Apify pricing and account usage rules apply.
 
-Start with the [developer quickstart](https://metraskeld.pages.dev/developers). Inspect the decision status and audit evidence, and retain human approval. No automatic purchasing. The current release does not accept PDFs or certify document authenticity.
+## 03 / Built for integration
 
-We are researching product matching and invoice consistency tools. These are not available products yet.
+```text
+Structured quotes
+       |
+       v
+Metraskeld Quote Intelligence
+       |
+       v
+Decision status + arithmetic audit + clarification guidance
+       |
+       v
+Human approval
+```
 
-## Feedback
+Inspect the returned decision and evidence. Never treat a successful run as purchase approval. The current release does not accept PDF inputs, authenticate documents or place orders.
 
-Use our [product issue channel](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence/issues) for questions. Use fictional data; never post API tokens, confidential quotes or personal data.
+## 04 / Research directions
+
+Product matching and invoice consistency are being explored as future product directions. They are not available services.
+
+## 05 / Feedback & support
+
+Have an integration question? Use the [Actor issue channel](https://apify.com/hushed_saddlebag/metraskeld-quote-intelligence/issues). Use fictional examples and never post credentials, confidential quotes or personal data.
 
 ---
 
-<div align="center">METRASKELD · Decision intelligence for automated workflows</div>
+<div align="center">
+
+**METRASKELD** · Decision intelligence for automated workflows
+
+[metraskeld.pages.dev](https://metraskeld.pages.dev)
+
+</div>
